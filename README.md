@@ -1,5 +1,7 @@
 # Gorilla vs. Congress
 
+**Play: https://almanalaysay93-gif.github.io/gorilla-vs-congress/**
+
 ```
 node start.mjs
 ```
