@@ -1,0 +1,3 @@
+# the ceremonial flag from BlenderKit, lighter, same pictures.   blender -b out/bk/flag.blend -P flag.py
+import bpy, sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from common import *
+o = [x for x in bpy.data.objects if x.type == 'MESH'][0]; o.parent = None; only(o); bpy.ops.object.transform_apply(location=True, rotation=True, scale=True); m = o.modifiers.new('d', 'DECIMATE'); m.ratio = .34; bpy.ops.object.modifier_apply(modifier='d'); o.name = 'flag'; im = [i for i in bpy.data.images if 'BaseColor' in i.name][0]; new = bpy.data.images.load(OUT + '/flagtex.png'); new.name = 'flag_color'; im.user_remap(new); bpy.data.images.remove(im); print('FLAG', sum(len(p.vertices) - 2 for p in o.data.polygons)); glb(OUT + '/flag.glb', o)

@@ -1,0 +1,30 @@
+GORILLA VS. CONGRESS: credits
+
+Greg, the delegates, the Supreme Speaker, the chamber: Blender files of this project (outputs/), made lighter for the browser with blender/*.py.
+Jeepney: made for Coastal Road Kamote, same author.
+three.js r182: MIT, vendor/three-LICENSE.txt
+Music bgm_fight, bgm_boss: generated locally with ACE-Step 1.5 for this game.
+Voices v_*: Gemini TTS, a few lines Microsoft Filipino voices through edge-tts (check its terms before a commercial release).
+
+Materials in assets/pbr (graded): Poly Haven, CC0, https://polyhaven.com/license: dark_wood, american_walnut_veneer, brown_leather, dirty_carpet, rough_linen, marble_01 (pores). Marble slabs made for this game.
+
+Flag stand: BlenderKit, "Philippines Ceremonial flag on stand" by Demycs, royalty free, made lighter, cloth picture replaced by the flag of the fictional Republika ng Saging.
+Lip shapes: Rhubarb Lip Sync (MIT).
+
+Sounds (cut and levelled):
+- `wood.mp3`: "Smash.ogg" by egomassive, CC0 1.0, https://freesound.org/people/egomassive/sounds/536777
+- `slap.mp3`: "Face Slap" by Jagadamba, BY 4.0, https://freesound.org/people/Jagadamba/sounds/387705
+- `punch.mp3`: "Punch Hit 1.wav" by joe_anderson22, CC0 1.0, https://freesound.org/people/joe_anderson22/sounds/439747
+- `glass.mp3`: "Glass Shattering and Falling" by 221Beimesche, CC0 1.0, https://freesound.org/people/221Beimesche/sounds/336425
+- `gavel.mp3`: "gavel-triplemad.flac" by zerolagtime, BY 3.0, https://freesound.org/people/zerolagtime/sounds/70071
+- `scratch.mp3`: "Record Scratch #4" by musicvision31, CC0 1.0, https://freesound.org/people/musicvision31/sounds/431777
+- `roar.mp3`: "Alien Gorilla Roar" by Scpsea, CC0 1.0, https://freesound.org/people/Scpsea/sounds/712766
+- `scream.mp3`: "Falldown.wav" by JohnnyDiamond, BY 4.0, https://freesound.org/people/JohnnyDiamond/sounds/48052
+- `door.mp3`: "Metal Door Slam Heavy Reverb 4" by Sheyvan, CC0 1.0, https://freesound.org/people/Sheyvan/sounds/570001
+- `cheer.mp3`: "Crowd Cheering" by SoundsExciting, CC0 1.0, https://freesound.org/people/SoundsExciting/sounds/365132
+- `stomp.mp3`: "Custom_heavy_robot_footstep_sounds_various_speeds_12292023" by Artninja, BY 4.0, https://freesound.org/people/Artninja/sounds/717792
+- `murmur.mp3`: "audience becomes still 01.wav" by klankbeeld, BY 4.0, https://freesound.org/people/klankbeeld/sounds/171550
+- `thud.mp3`: "body-fall-5.wav" by CosmicEmbers, BY 3.0, https://freesound.org/people/CosmicEmbers/sounds/160742
+- `boom.mp3`: "Cinematic Impact Boom Metalic" by EminYILDIRIM, CC0 1.0, https://freesound.org/people/EminYILDIRIM/sounds/535413
+- `splash.mp3`: "Water pouring 9.wav" by Quistard, BY 3.0, https://freesound.org/people/Quistard/sounds/166824
+- `buzzer.mp3`: "Analog Alarm Clock" by bone666138, BY 4.0, https://freesound.org/people/bone666138/sounds/198841
