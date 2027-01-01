@@ -8,6 +8,9 @@ Voices v_*: Gemini TTS, a few lines Microsoft Filipino voices through edge-tts (
 
 Materials in assets/pbr (graded): Poly Haven, CC0, https://polyhaven.com/license: dark_wood, american_walnut_veneer, brown_leather, dirty_carpet, rough_linen, marble_01 (pores). Marble slabs made for this game.
 
+Cut scene sets (flooded barangay, zoo, dusk street, Congress plaza, MRT station): made for this game, blender/sets.py. Jeepney, taxis, car, van in them: Coastal Road Kamote, same author.
+Skies and surfaces of the sets: Poly Haven, CC0: overcast_soil_puresky, belfast_sunset_puresky, kloofendal_48d_partly_cloudy_puresky, qwantani_dusk_2_puresky, qwantani_moonrise_puresky, concrete_wall_008, painted_plaster_wall, concrete_floor_worn_001, rock_wall_08, corrugated_iron, asphalt_02, rusty_metal_02, weathered_planks.
+
 Flag stand: BlenderKit, "Philippines Ceremonial flag on stand" by Demycs, royalty free, made lighter, cloth picture replaced by the flag of the fictional Republika ng Saging.
 Lip shapes: Rhubarb Lip Sync (MIT).
 

@@ -6,7 +6,9 @@ def gpu(samples=16):
     for d in p.devices: d.use = d.type == 'OPTIX'
     s.cycles.device = 'GPU'
 def only(*obs):
-    for o in bpy.context.view_layer.objects: o.select_set(False)
+    bpy.context.view_layer.update()
+    for o in bpy.context.view_layer.objects:
+        if o: o.select_set(False)
     for o in obs: o.hide_set(False); o.hide_viewport = False; o.select_set(True)
     bpy.context.view_layer.objects.active = obs[0]
 def plain(o, name, keys=True):
